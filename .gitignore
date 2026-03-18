@@ -1,0 +1,11 @@
+node_modules/
+.next/
+data/
+.env.local
+.env
+*.db
+*.mp3
+*.mp4
+*.jpg
+*.png
+!public/**
